@@ -1,0 +1,9 @@
+targets:
+  $default:
+    builders:
+      mobx_codegen|mobx_generator:
+        options:
+          # Generate files with .g.dart extension
+          generate_for:
+            - lib/**/*.dart
+            - test/**/*.dart

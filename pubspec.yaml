@@ -1,0 +1,60 @@
+name: student_attendance_system
+description: "A new Nowa project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  nowa_runtime: ^0.1.2
+  flutter_html: ^3.0.0
+  flutter_svg: ^2.2.0
+  
+  # State Management - MobX
+  mobx: ^2.3.0+1
+  flutter_mobx: ^2.2.0+2
+  provider: ^6.1.5
+  
+  # Data Persistence
+  shared_preferences: ^2.5.3
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  
+  # UI Components
+  table_calendar: ^3.0.9
+  percent_indicator: ^4.2.3
+  fl_chart: ^0.68.0
+  
+  # PDF Generation
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  
+  # Utilities
+  intl: ^0.20.2
+  dio: ^5.5.0+1
+  collection: ^1.19.1
+  share_plus: ^7.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  
+  # MobX Code Generation
+  build_runner: ^2.4.6
+  mobx_codegen: ^2.6.0+1
+
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true

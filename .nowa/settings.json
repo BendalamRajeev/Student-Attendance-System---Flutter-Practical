@@ -1,0 +1,8 @@
+{
+    "version": "3.1.0",
+    "app": {
+        "name": "student_attendance_system",
+        "package_name": "com.example.studentattendancesystem"
+    },
+    "main": {}
+}
